@@ -1,0 +1,5 @@
+Welcome to the Indoor Farming Wizard wiki!
+
+This wiki is a knowledge base for case-studies, best practices, equipment specifications, expert knowledge, local zoning regulations, guidance for compliance, plant physiology, typologies and much more. Please feel free to explore, make contributions and build this wiki in order to accelerate knowledge transfer across the sector. 
+
+Open databases and knowledge-bases will help create a smart ecosystem for indoor and vertical farming services and information, centralising scattered solutions in the same place. Various mediums of knowledge can be shared here: plant data service businesses for data processing, application software development, social business, entertainment, education, science-based art, personalised medicine, plant-based smart community and people’s welfare in a sustainable society. Growers can share ideas and lessons learned across crops, markets and continents.
