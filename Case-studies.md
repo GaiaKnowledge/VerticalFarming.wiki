@@ -1,27 +1,6 @@
-North America:
-USA
-Canada
+Research and Development:
 
-Europe: 
-United Kingdom
-France
-Italy
-Germany
-Portugal
-Spain
-Norway
-Denmark
-Netherlands
-Iceland
+Commercial:
 
-Pacific-Asia:
+Educational:
 
-South America:
-Argentina
-Brazil
-Mexico
-
-
-Middle-east:
-
-Australia:
