@@ -1,4 +1,4 @@
-Welcome to the Indoor Farming Wizard wiki!
+Welcome to the Vertical Farming Wizard wiki!
 
 This wiki is a knowledge base for case-studies, best practices, equipment specifications, expert knowledge, local zoning regulations, guidance for compliance, plant physiology, typologies and much more. Please feel free to explore, make contributions and build this wiki in order to accelerate knowledge transfer across the sector. 
 
